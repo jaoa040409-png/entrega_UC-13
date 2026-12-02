@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+    name="description"
+    content="Reserve salas de estudo em segundos, sem planilha e sem fila no 
+balcão."
+    />
+    <title>ReservaFácil — Reserva de salas de estudo</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+    <p>ReservaFácil</p>
+    <nav>
+        <ul>
+        <li><a href="#funcionalidades">Funcionalidades</a></li>
+        <li><a href="#demonstracao">Demonstração</a></li>
+        <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+    </header>
+
+    <main>
+    <!-- SEÇÃO: HERO -->
+    <section id="hero">
+        <h1>ReservaFácil</h1>
+        <p>
+        Reserve salas de estudo em segundos,<strong> sem planilha </strong> e <em>sem fila no
+        balcão.</em>
+        <a href="#funcionalidades" class="cta">Saiba mais</a>
+        </p>
+    </section>
+
+    <!-- SEÇÃO: FUNCIONALIDADES -->
+    <section id="funcionalidades">
+        <h2>Funcionalidades</h2>
+        <ul>
+            <li><strong>Agenda em tempo real:</strong> veja quais salas estão disponíveis em cada horário.</li>
+            <li><strong>Reserva em dois cliques:</strong> escolha a sala , horario e pronto</li>
+            <li><strong>Lembretes por e-mail:</strong> um aviso antes de a sua reserva começar.</li> 
+            <li><strong>Cancelamento fácil:</strong> desistiu? Libere a sala para outra pessoa.</li>
+        </ul>
+    </section>
+
+    <!-- SEÇÃO: DEMONSTRAÇÃO -->
+    <section id="demonstracao">
+        <h2>Demonstração</h2>
+    <img src="img/tela-agenda.jpeg" alt="Agenda do dia com as salas reservadas destacadas em azul" 
+width="800" height="500"> 
+    <img src="img/tela-salas.jpeg" alt="Lista de salas com a capacidade e a situação de cada uma" 
+width="800" height="500"> 
+    <img src="img/tela-reservas.jpeg" alt="Lista das reservas do usuário, cada uma com o botão 
+Cancelar" width="800" height="500"> 
+    </section>
+
+    <!-- SEÇÃO: CONTATO -->
+    <section id="contato">
+        <h2>Contato</h2>
+<p>Quer usar o ReservaFácil na sua escola ou biblioteca? Mande uma mensagem.</p> 
+        <form method="get"> 
+        <div> 
+            <label for="nome">Nome completo</label> 
+            <input type="text" id="nome" name="nome" required minlength="3" autocomplete="name"> 
+        </div> 
+        <div> 
+            <label for="email">E-mail</label> 
+            <input type="email" id="email" name="email" required autocomplete="email" 
+placeholder="voce@exemplo.com"> 
+        </div> 
+        <div> 
+            <label for="telefone">Telefone</label> 
+        <input type="tel" id="telefone" name="telefone" pattern="\(\d{2}\) \d{4,5}-\d{4}" 
+autocomplete="tel" placeholder="(31) 99999-9999"> 
+    </div> 
+        <div> 
+            <label for="assunto">Assunto</label> 
+            <select id="assunto" name="assunto" required> 
+            <option value="">Escolha um assunto</option> 
+            <option value="demonstracao">Solicitar demonstração</option> 
+            <option value="suporte">Suporte técnico</option> 
+            <option value="parceria">Parceria</option> 
+            </select> 
+        </div> 
+        <div> 
+            <label for="mensagem">Mensagem</label> 
+            <textarea id="mensagem" name="mensagem" rows="5" required minlength="20"></textarea> 
+        </div> 
+        <div> 
+            <input type="checkbox" id="termos" name="termos" required> 
+            <label for="termos">Aceito os termos de uso</label> 
+        </div> 
+        <button type="submit">Enviar mensagem</button> 
+        </form> 
+    </section>
+    </main>
+
+    <footer>
+    <p>Desenvolvido pelo Grupo Exemplo — UC 13, SENAC Minas Gerais , 2026</p>
+    </footer>
+</body>
+</html>
