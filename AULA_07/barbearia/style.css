@@ -7,6 +7,7 @@
 
 body {
     font-family: Arial, sans-serif;
+<<<<<<< HEAD
     background-color: #222;
     color: white;
     padding-top: 140px;
@@ -37,6 +38,23 @@ h2 {
 }
 
 /* Cartões de serviços */
+=======
+    background-color: #1a1a1a;
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+    background-color: #111;
+}
+
+h2 {
+    text-align: center;
+    margin: 30px 0;
+}
+
+>>>>>>> 73df3da (entrega atividades dia 07)
 .servico {
     width: 100%;
     max-width: 480px;
@@ -45,23 +63,33 @@ h2 {
     margin: 0 auto 16px;
 }
 
+<<<<<<< HEAD
 /* Nome e preço */
+=======
+>>>>>>> 73df3da (entrega atividades dia 07)
 .linha {
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 12px;
+<<<<<<< HEAD
+=======
+    margin-bottom: 10px;
+>>>>>>> 73df3da (entrega atividades dia 07)
 }
 
 .servico strong {
     color: gold;
 }
 
+<<<<<<< HEAD
 .servico p {
     margin-top: 10px;
 }
 
 /* Rodapé */
+=======
+>>>>>>> 73df3da (entrega atividades dia 07)
 footer {
     text-align: center;
     padding: 20px;
