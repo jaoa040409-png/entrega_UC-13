@@ -1,70 +1,93 @@
+/* Fonte do Google Fonts: Poppins, nos pesos normal (400), seminegrito (600) e negrito (700) */
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
 
+/* ===================================================================== 
+    O Bootstrap cuida da estrutura e da responsividade. 
+   Este arquivo cuida da IDENTIDADE: cores, fonte e detalhes próprios. 
+   Ele é ligado DEPOIS do Bootstrap, para vencer as disputas de mesma 
+   especificidade (cascata). 
+   ===================================================================== */
+
+/* ===== Variáveis: a paleta e a tipografia do ReservaFácil ===== */
 :root {
     --cor-primaria: #1e3a8a;
+    --cor-primaria-escura: #172d6b;
     --cor-secundaria: #fbbf24;
     --cor-fundo: #f8fafc;
     --cor-texto: #1f2937;
-    --fonte-principal: "Poppins" , Arial, sans-serif;
-    --fonte-tamanho: 16px;
-
+    --fonte-principal: "Poppins", Arial, sans-serif;
 }
 
- *{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
 
+/* ===== Base ===== */
 body {
     font-family: var(--fonte-principal);
-    font-size: var(--fonte-tamanho-base);
     color: var(--cor-texto);
     background-color: var(--cor-fundo);
-    line-height: 1.6;
 }
 
-h1, h2{ 
+h1,
+h2 {
     color: var(--cor-primaria);
-    line-height: 1.2;
+    font-weight: 700;
 }
 
-header {
+strong {
+    font-weight: 700;
+}
+
+/* ===== Barra de navegação ===== */
+.navbar {
     background-color: var(--cor-primaria);
-    padding: 1.2;
 }
 
-nav ul{
-    display: flex;
-    gap: 24px;
-    list-style: none;
+.navbar-brand {
+    font-weight: 700;
 }
 
-nav a { 
-color: #ffffff; 
-text-decoration: none; 
-} 
-
-nav a:hover, 
-nav a:focus { 
-color: var(--cor-secundaria); 
-text-decoration: underline; 
-} 
-
-/* ===== Seções ===== */ 
-main section { 
-padding: 32px 24px; 
-} 
-
-main ul { 
-padding-left: 24px; 
-} 
-
-*{
-background-color: #e0e7ff;
+.navbar .nav-link {
+    color: #ffffff;
 }
 
-.cta {
-    color: var(--cor-primaria);
-    font-weight: 600;
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+    color: var(--cor-secundaria);
 }
+
+/* ===== Botão primário na cor do ReservaFácil ===== */
+.btn-primary {
+    --bs-btn-bg: var(--cor-primaria);
+    --bs-btn-border-color: var(--cor-primaria);
+    --bs-btn-hover-bg: var(--cor-primaria-escura);
+    --bs-btn-hover-border-color: var(--cor-primaria-escura);
+    --bs-btn-active-bg: var(--cor-primaria-escura);
+}
+
+/* ===== Seções ===== */
+#hero {
+    background-color: #e0e7ff;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+/* ===== Rodapé ===== */
+footer {
+    background-color: var(--cor-primaria);
+    color: #ffffff;
+}
+
+footer a {
+    color: #ffffff;
+}
+
+/* Aula 10 — tema escuro controlado pela classe no body */
+body.dark-mode { --cor-fundo: #0f172a; --cor-texto: #e2e8f0; background-color: var(--cor-fundo); color: var(--cor-texto); }
+.dark-mode h1, .dark-mode h2 { color: var(--cor-secundaria); }
+.dark-mode #hero, .dark-mode .card { background-color: #1e293b; color: var(--cor-texto); }
+.dark-mode .card { border-color: #334155; }
+.dark-mode .form-control, .dark-mode .form-select { background-color: #1e293b; color: var(--cor-texto); border-color: #475569; }
+.dark-mode .btn-outline-dark { --bs-btn-color: var(--cor-texto); --bs-btn-border-color: var(--cor-texto); }
+.dark-mode .form-control::placeholder { color: #94a3b8; }
+.dark-mode footer { color: var(--cor-texto); }
